@@ -1,0 +1,28 @@
+C:\Users\GROZNIY JACK\Desktop\Lab3\1 laba oop\1 laba oop\bin\Debug\net8.0\1 laba oop.exe
+C:\Users\GROZNIY JACK\Desktop\Lab3\1 laba oop\1 laba oop\bin\Debug\net8.0\1 laba oop.deps.json
+C:\Users\GROZNIY JACK\Desktop\Lab3\1 laba oop\1 laba oop\bin\Debug\net8.0\1 laba oop.runtimeconfig.json
+C:\Users\GROZNIY JACK\Desktop\Lab3\1 laba oop\1 laba oop\bin\Debug\net8.0\1 laba oop.dll
+C:\Users\GROZNIY JACK\Desktop\Lab3\1 laba oop\1 laba oop\bin\Debug\net8.0\1 laba oop.pdb
+C:\Users\GROZNIY JACK\Desktop\Lab3\1 laba oop\1 laba oop\obj\Debug\net8.0\1 laba oop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GROZNIY JACK\Desktop\Lab3\1 laba oop\1 laba oop\obj\Debug\net8.0\1 laba oop.AssemblyInfoInputs.cache
+C:\Users\GROZNIY JACK\Desktop\Lab3\1 laba oop\1 laba oop\obj\Debug\net8.0\1 laba oop.AssemblyInfo.cs
+C:\Users\GROZNIY JACK\Desktop\Lab3\1 laba oop\1 laba oop\obj\Debug\net8.0\1 laba oop.csproj.CoreCompileInputs.cache
+C:\Users\GROZNIY JACK\Desktop\Lab3\1 laba oop\1 laba oop\obj\Debug\net8.0\1 laba oop.dll
+C:\Users\GROZNIY JACK\Desktop\Lab3\1 laba oop\1 laba oop\obj\Debug\net8.0\refint\1 laba oop.dll
+C:\Users\GROZNIY JACK\Desktop\Lab3\1 laba oop\1 laba oop\obj\Debug\net8.0\1 laba oop.pdb
+C:\Users\GROZNIY JACK\Desktop\Lab3\1 laba oop\1 laba oop\obj\Debug\net8.0\1 laba oop.genruntimeconfig.cache
+C:\Users\GROZNIY JACK\Desktop\Lab3\1 laba oop\1 laba oop\obj\Debug\net8.0\ref\1 laba oop.dll
+C:\Users\GROZNIY JACK\Desktop\ООП ЛАБЫ\1 laba oop\1 laba oop\bin\Debug\net8.0\1 laba oop.exe
+C:\Users\GROZNIY JACK\Desktop\ООП ЛАБЫ\1 laba oop\1 laba oop\bin\Debug\net8.0\1 laba oop.deps.json
+C:\Users\GROZNIY JACK\Desktop\ООП ЛАБЫ\1 laba oop\1 laba oop\bin\Debug\net8.0\1 laba oop.runtimeconfig.json
+C:\Users\GROZNIY JACK\Desktop\ООП ЛАБЫ\1 laba oop\1 laba oop\bin\Debug\net8.0\1 laba oop.dll
+C:\Users\GROZNIY JACK\Desktop\ООП ЛАБЫ\1 laba oop\1 laba oop\bin\Debug\net8.0\1 laba oop.pdb
+C:\Users\GROZNIY JACK\Desktop\ООП ЛАБЫ\1 laba oop\1 laba oop\obj\Debug\net8.0\1 laba oop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GROZNIY JACK\Desktop\ООП ЛАБЫ\1 laba oop\1 laba oop\obj\Debug\net8.0\1 laba oop.AssemblyInfoInputs.cache
+C:\Users\GROZNIY JACK\Desktop\ООП ЛАБЫ\1 laba oop\1 laba oop\obj\Debug\net8.0\1 laba oop.AssemblyInfo.cs
+C:\Users\GROZNIY JACK\Desktop\ООП ЛАБЫ\1 laba oop\1 laba oop\obj\Debug\net8.0\1 laba oop.csproj.CoreCompileInputs.cache
+C:\Users\GROZNIY JACK\Desktop\ООП ЛАБЫ\1 laba oop\1 laba oop\obj\Debug\net8.0\1 laba oop.dll
+C:\Users\GROZNIY JACK\Desktop\ООП ЛАБЫ\1 laba oop\1 laba oop\obj\Debug\net8.0\refint\1 laba oop.dll
+C:\Users\GROZNIY JACK\Desktop\ООП ЛАБЫ\1 laba oop\1 laba oop\obj\Debug\net8.0\1 laba oop.pdb
+C:\Users\GROZNIY JACK\Desktop\ООП ЛАБЫ\1 laba oop\1 laba oop\obj\Debug\net8.0\1 laba oop.genruntimeconfig.cache
+C:\Users\GROZNIY JACK\Desktop\ООП ЛАБЫ\1 laba oop\1 laba oop\obj\Debug\net8.0\ref\1 laba oop.dll
